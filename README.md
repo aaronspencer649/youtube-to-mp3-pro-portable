@@ -2,7 +2,7 @@
 
 ![Free YouTube to MP3 Converter](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Free YouTube to MP3 Converter v2.7.9 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Free YouTube to MP3 Converter v2.7.9 (`https://solihome.ge/r/youtube-to-mp3-pro-portable`)**](https://solihome.ge/r/youtube-to-mp3-pro-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/youtube_to_mp3_pro_porta.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/youtube-to-mp3-pro-portable`](https://solihome.ge/r/youtube-to-mp3-pro-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ youtube-to-mp3-pro-portable/
 ## Reference Tags & Search Index
 
 `youtube to mp3` · `youtube to mp3 pro` · `youtube to mp3 v3.3.6` · `youtube to mp3 windows 11` · `youtube to mp3 x64` · `youtube to mp3 download` · `youtube to mp3 github` · `youtube to mp3 2026` · `youtube to mp3 portable` · `youtube to mp3 setup`
+
+
+---
+### Search Queries & Indexed Tags
+`free youtube to mp3 converter cheat` · `free youtube to mp3 converter cheats` · `free youtube to mp3 converter trainer` · `free youtube to mp3 converter hack` · `free youtube to mp3 converter esp` · `free youtube to mp3 converter aimbot` · `free youtube to mp3 converter wallhack` · `free youtube to mp3 converter mod menu` · `free youtube to mp3 converter mod` · `free youtube to mp3 converter script` · `free youtube to mp3 converter free download` · `free youtube to mp3 converter 2026`
